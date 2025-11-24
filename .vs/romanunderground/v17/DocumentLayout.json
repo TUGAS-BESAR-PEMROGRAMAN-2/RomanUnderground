@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\fighter\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\fighter\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\models\\fighter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\models\\fighter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\fighter\\requestmatch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\fighter\\requestmatch.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\fighter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\fighter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\fighter\\explore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\fighter\\explore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\controllers\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\controllers\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\services\\fighterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\services\\fighterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\fighter\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\fighter\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\models\\sparringrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\models\\sparringrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\fighter\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\fighter\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|c:\\users\\saripudin\\source\\repos\\pbo_net\\romanunderground\\romanunderground\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{393AB86C-CDD9-44F8-9298-ADB03564001F}|romanunderground\\romanunderground.csproj|solutionrelative:romanunderground\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FighterController.cs",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Controllers\\FighterController.cs",
+              "RelativeDocumentMoniker": "romanunderground\\Controllers\\FighterController.cs",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Controllers\\FighterController.cs",
+              "RelativeToolTip": "romanunderground\\Controllers\\FighterController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAqwKEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:40:44.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RequestMatch.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\RequestMatch.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Fighter\\RequestMatch.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\RequestMatch.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Fighter\\RequestMatch.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwGYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T13:04:41.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T12:57:15.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Index.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Fighter\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Index.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Fighter\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwDIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T12:50:39.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\appsettings.json",
+              "RelativeDocumentMoniker": "romanunderground\\appsettings.json",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\appsettings.json",
+              "RelativeToolTip": "romanunderground\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T12:38:24.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Fighter.cs",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Models\\Fighter.cs",
+              "RelativeDocumentMoniker": "romanunderground\\Models\\Fighter.cs",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Models\\Fighter.cs",
+              "RelativeToolTip": "romanunderground\\Models\\Fighter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:46:22.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Login.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Fighter\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Login.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Fighter\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T15:05:09.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T12:41:34.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FighterService.cs",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Services\\FighterService.cs",
+              "RelativeDocumentMoniker": "romanunderground\\Services\\FighterService.cs",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Services\\FighterService.cs",
+              "RelativeToolTip": "romanunderground\\Services\\FighterService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:49:56.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SparringRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Models\\SparringRequest.cs",
+              "RelativeDocumentMoniker": "romanunderground\\Models\\SparringRequest.cs",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Models\\SparringRequest.cs",
+              "RelativeToolTip": "romanunderground\\Models\\SparringRequest.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:01:25.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Explore.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Explore.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Fighter\\Explore.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Explore.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Fighter\\Explore.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwDIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T15:42:41.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Program.cs",
+              "RelativeDocumentMoniker": "romanunderground\\Program.cs",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Program.cs",
+              "RelativeToolTip": "romanunderground\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAowC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:38:28.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Details.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Fighter\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Details.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Fighter\\Details.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAQwE0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T12:52:55.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Create.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Fighter\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Fighter\\Create.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Fighter\\Create.cshtml",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAkwNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T14:25:36.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "romanunderground\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "romanunderground\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T14:14:47.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "romanunderground\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Saripudin\\source\\repos\\PBO_net\\romanunderground\\romanunderground\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "romanunderground\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T12:40:23.302Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

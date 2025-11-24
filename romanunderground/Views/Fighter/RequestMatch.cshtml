@@ -1,0 +1,106 @@
+﻿@model romanunderground.Models.SparringRequest
+
+@{
+    ViewData["Title"] = "Atur Jadwal";
+}
+
+<div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-gray-50">
+
+    <div class="max-w-4xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+
+        <div class="md:w-5/12 bg-gray-900 text-white p-8 flex flex-col justify-between relative overflow-hidden">
+
+            <div class="absolute inset-0 opacity-30 bg-[url('https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center"></div>
+
+            <div class="relative z-10 mt-4">
+                <div class="mb-8">
+                    <div class="w-16 h-1 bg-red-600 mb-4"></div> <p class="text-gray-400 text-xs uppercase tracking-wider mb-1">Target Lawan</p>
+                    <h1 class="text-3xl font-extrabold text-white">@Model.TargetName</h1>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white/10 p-4 rounded-xl border border-white/10 backdrop-blur-md">
+                        <div class="flex gap-3">
+                            <div class="bg-red-600 p-2 rounded-lg h-fit">
+                                <span class="text-xl">📍</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-sm text-white">Info Lokasi</p>
+                                <p class="text-xs text-gray-300 mt-1 leading-relaxed">
+                                    Pastikan lokasi yang dipilih memiliki standar keamanan bela diri (Matras/Ring/Octagon).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white/10 p-4 rounded-xl border border-white/10 backdrop-blur-md">
+                        <div class="flex gap-3">
+                            <div class="bg-gray-700 p-2 rounded-lg h-fit">
+                                <span class="text-xl">🛡️</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-sm text-white">Safety First</p>
+                                <p class="text-xs text-gray-300 mt-1 leading-relaxed">
+                                    Wajib menggunakan pelindung (Gloves, Shin Guard, Mouthguard) saat latihan.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative z-10 mt-8">
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Roman Underground Arena</p>
+            </div>
+        </div>
+
+        <div class="md:w-7/12 p-8 md:p-12 bg-white">
+            <h2 class="text-2xl font-bold text-gray-900 mb-1">Atur Jadwal</h2>
+            <p class="text-sm text-gray-500 mb-6">Lengkapi detail pertemuan di bawah ini.</p>
+
+            <form asp-action="RequestMatch" method="post" class="space-y-5">
+                <input type="hidden" asp-for="TargetId" />
+                <input type="hidden" asp-for="TargetName" />
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label asp-for="Date" class="block text-sm font-medium text-gray-700 mb-1">Tanggal</label>
+                        <input asp-for="Date" class="block w-full rounded-lg border-gray-300 bg-gray-50 shadow-sm focus:border-red-500 focus:ring-red-500 sm:text-sm transition" />
+                        <span asp-validation-for="Date" class="text-xs text-red-600"></span>
+                    </div>
+                    <div>
+                        <label asp-for="Time" class="block text-sm font-medium text-gray-700 mb-1">Jam</label>
+                        <input asp-for="Time" class="block w-full rounded-lg border-gray-300 bg-gray-50 shadow-sm focus:border-red-500 focus:ring-red-500 sm:text-sm transition" />
+                        <span asp-validation-for="Time" class="text-xs text-red-600"></span>
+                    </div>
+                </div>
+
+                <div>
+                    <label asp-for="Location" class="block text-sm font-medium text-gray-700 mb-1">Nama Tempat / Gym</label>
+                    <div class="relative rounded-md shadow-sm">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <span class="text-gray-400">🏢</span>
+                        </div>
+                        <input asp-for="Location" class="block w-full pl-10 rounded-lg border-gray-300 bg-gray-50 focus:border-red-500 focus:ring-red-500 sm:text-sm transition" placeholder="Contoh: Gorilla Gym" />
+                    </div>
+                    <span asp-validation-for="Location" class="text-xs text-red-600"></span>
+                </div>
+
+                <div>
+                    <label asp-for="Message" class="block text-sm font-medium text-gray-700 mb-1">Catatan</label>
+                    <textarea asp-for="Message" rows="3" class="block w-full rounded-lg border-gray-300 bg-gray-50 shadow-sm focus:border-red-500 focus:ring-red-500 sm:text-sm transition" placeholder="Pesan tambahan untuk lawan..."></textarea>
+                </div>
+
+                <div class="pt-4 flex gap-3">
+                    <a asp-action="Index" class="px-6 py-3 border border-gray-300 rounded-lg text-sm font-medium text-gray-700 bg-white hover:bg-gray-50 transition">
+                        Batal
+                    </a>
+                    <button type="submit" class="flex-1 px-6 py-3 border border-transparent rounded-lg text-sm font-bold text-white bg-gray-900 hover:bg-black shadow-lg transition transform hover:-translate-y-0.5">
+                        Konfirmasi Jadwal
+                    </button>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</div>

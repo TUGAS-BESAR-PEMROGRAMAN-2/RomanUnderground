@@ -1,0 +1,209 @@
+﻿@model romanunderground.Models.Fighter
+
+@{
+    ViewData["Title"] = "Daftar Petarung Baru";
+}
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-gray-50">
+    <div class="max-w-3xl w-full space-y-8 bg-white p-10 rounded-2xl shadow-xl border border-gray-100">
+
+        <div class="text-center">
+            <h2 class="mt-2 text-3xl font-extrabold text-gray-900">
+                Bergabung ke Arena 🥊
+            </h2>
+            <p class="mt-2 text-sm text-gray-600">
+                Isi biodata lengkap, tentukan lokasi markasmu, dan upload foto terbaik.
+            </p>
+        </div>
+
+        <form asp-action="Create" enctype="multipart/form-data" class="mt-8 space-y-6">
+
+            <div class="bg-red-50 p-6 rounded-xl border border-red-100">
+                <h3 class="text-lg font-bold text-red-700 mb-4 border-b border-red-200 pb-2">🔐 Informasi Akun</h3>
+                <div class="grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-2">
+                    <div>
+                        <label asp-for="Username" class="block text-sm font-medium text-gray-700">Username</label>
+                        <input asp-for="Username" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm" placeholder="user123" />
+                        <span asp-validation-for="Username" class="text-xs text-red-600"></span>
+                    </div>
+                    <div>
+                        <label asp-for="Password" class="block text-sm font-medium text-gray-700">Password</label>
+                        <input asp-for="Password" type="password" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm" placeholder="Rahasia..." />
+                        <span asp-validation-for="Password" class="text-xs text-red-600"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <label asp-for="Name" class="block text-sm font-medium text-gray-700">Nama Lengkap / Julukan</label>
+                <input asp-for="Name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm" placeholder="Contoh: Budi 'The Crusher'" />
+                <span asp-validation-for="Name" class="text-xs text-red-600"></span>
+            </div>
+
+            <div class="grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-2">
+                <div>
+                    <label asp-for="MartialArt" class="block text-sm font-medium text-gray-700">Gaya Bela Diri</label>
+                    <select asp-for="MartialArt" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm">
+                        <option value="">Pilih Gaya...</option>
+                        <option value="Boxing">Boxing 🥊</option>
+                        <option value="Muay Thai">Muay Thai 🦵</option>
+                        <option value="BJJ / Grappling">BJJ / Grappling 🥋</option>
+                        <option value="Silat">Pencak Silat 🇮🇩</option>
+                        <option value="Karate">Karate 🥋</option>
+                        <option value="MMA">MMA (Campuran) 🔥</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label asp-for="SkillLevel" class="block text-sm font-medium text-gray-700">Tingkat Skill</label>
+                    <select asp-for="SkillLevel" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm">
+                        <option value="Pemula">Pemula (Newbie)</option>
+                        <option value="Menengah">Menengah (Intermediate)</option>
+                        <option value="Lanjut">Lanjut (Advanced)</option>
+                        <option value="Pro">Profesional (Pro)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-2">
+                <div>
+                    <label asp-for="Height" class="block text-sm font-medium text-gray-700">Tinggi (cm)</label>
+                    <input asp-for="Height" type="number" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm" />
+                </div>
+                <div>
+                    <label asp-for="Weight" class="block text-sm font-medium text-gray-700">Berat (kg)</label>
+                    <input asp-for="Weight" type="number" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-sm" />
+                </div>
+            </div>
+
+            <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                <label class="block text-sm font-medium text-gray-700 mb-2">Pilih Lokasi Gym/Markas</label>
+
+                <div id="map" class="h-64 w-full rounded-lg border-2 border-gray-300 shadow-inner mb-3 z-0"></div>
+
+                <label asp-for="Location" class="text-xs text-gray-500">Alamat (Klik peta untuk isi otomatis)</label>
+                <div class="relative rounded-md shadow-sm mt-1">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                        <span>📍</span>
+                    </div>
+                    <input asp-for="Location"
+                           id="LocationInput"
+                           type="text"
+                           class="pl-10 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 bg-white text-gray-700 focus:ring-red-500 focus:border-red-500 sm:text-sm"
+                           placeholder="Geser pin di peta..." />
+                </div>
+                <span asp-validation-for="Location" class="text-xs text-red-600"></span>
+            </div>
+
+            <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 text-center">
+                <label asp-for="ImageFile" class="block text-sm font-medium text-gray-700 mb-4">Upload Foto Profil</label>
+
+                <div class="flex justify-center mb-4">
+                    <img id="imgPreview" src="#" alt="Preview Foto"
+                         class="hidden w-40 h-40 rounded-full object-cover border-4 border-white shadow-lg" />
+                </div>
+
+                <input asp-for="ImageFile" type="file" accept="image/*"
+                       id="fileInput"
+                       onchange="tampilkanPreview(this)"
+                       class="block w-full text-sm text-gray-500
+                              file:mr-4 file:py-2 file:px-4
+                              file:rounded-full file:border-0
+                              file:text-sm file:font-semibold
+                              file:bg-red-50 file:text-red-700
+                              hover:file:bg-red-100
+                              cursor-pointer" />
+
+                <p class="mt-2 text-xs text-gray-500">Format: JPG, PNG, JPEG. Max 2MB.</p>
+                <span asp-validation-for="ImageFile" class="text-xs text-red-600"></span>
+            </div>
+
+            <div class="pt-5">
+                <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-bold text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 transition hover:scale-[1.02]">
+                    Simpan & Gabung! 🚀
+                </button>
+                <div class="text-center mt-4">
+                    <a asp-controller="Home" asp-action="Index" class="text-sm font-medium text-gray-600 hover:text-red-500">
+                        Batal
+                    </a>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+        // --- LOGIKA PETA ---
+        document.addEventListener("DOMContentLoaded", function() {
+            // Koordinat Awal: Jakarta (Monas)
+            var startLat = -6.1754;
+            var startLng = 106.8272;
+
+            // Inisialisasi Peta
+            var map = L.map('map').setView([startLat, startLng], 13);
+
+            // Tambahkan Gambar Peta (OpenStreetMap)
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '© OpenStreetMap contributors'
+            }).addTo(map);
+
+            // Tambahkan Pin Merah (Marker) yang bisa digeser
+            var marker = L.marker([startLat, startLng], { draggable: true }).addTo(map);
+
+            // Fungsi Mencari Alamat dari Koordinat (Nominatim API)
+            function updateLocationAddress(lat, lng) {
+                var url = `https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}`;
+
+                // Animasi Loading di input
+                document.getElementById('LocationInput').placeholder = "Sedang mencari alamat...";
+
+                fetch(url)
+                    .then(response => response.json())
+                    .then(data => {
+                        if(data && data.display_name) {
+                            // Ambil nama jalan/kota saja biar tidak kepanjangan
+                            // Atau ambil display_name lengkap
+                            document.getElementById('LocationInput').value = data.display_name;
+                        }
+                    })
+                    .catch(err => console.error("Gagal cari alamat:", err));
+            }
+
+            // Event: Saat Pin Selesai Digeser
+            marker.on('dragend', function(e) {
+                var position = marker.getLatLng();
+                updateLocationAddress(position.lat, position.lng);
+            });
+
+            // Event: Saat Peta Diklik
+            map.on('click', function(e) {
+                marker.setLatLng(e.latlng); // Pindahkan pin
+                updateLocationAddress(e.latlng.lat, e.latlng.lng);
+            });
+        });
+
+        // --- LOGIKA PREVIEW FOTO ---
+        function tampilkanPreview(input) {
+            const preview = document.getElementById('imgPreview');
+
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+
+                reader.onload = function(e) {
+                    preview.src = e.target.result;
+                    preview.classList.remove('hidden');
+                }
+
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+    </script>
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
