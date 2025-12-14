@@ -1,0 +1,106 @@
+﻿@model IEnumerable<romanunderground.Models.Fighter>
+
+@{
+    ViewData["Title"] = "Tempat Latihan Terbaik";
+    // Ambil daftar petarung unik berdasarkan Lokasi (sebagai simulasi daftar tempat)
+    var uniqueLocations = Model.GroupBy(f => f.Location)
+                               .Where(g => !string.IsNullOrEmpty(g.Key))
+                               .Select(g => new
+                               {
+                                   LocationName = g.Key,
+                                   FighterCount = g.Count(),
+                                   BestFighter = g.OrderByDescending(f => f.SkillLevel).FirstOrDefault()
+                               }).ToList();
+
+    // Ambil Fighter Terbaik (Global)
+    var topFighter = Model.OrderByDescending(f => f.SkillLevel).FirstOrDefault();
+}
+
+<div class="bg-gray-50 min-h-screen py-10 px-4 sm:px-6 lg:px-8">
+
+    @if (topFighter != null)
+    {
+        <div class="max-w-7xl mx-auto mb-12 bg-gray-900 text-white p-6 rounded-2xl shadow-xl border-t-4 border-red-600">
+            <div class="flex items-center justify-between">
+                <div>
+                    <span class="text-xs font-extrabold text-red-500 uppercase tracking-widest">⭐ TOP FIGHTER</span>
+                    <h1 class="text-3xl font-black mt-1">@topFighter.Name</h1>
+                    <p class="text-sm text-gray-400">Gaya: @topFighter.MartialArt | Level: @topFighter.SkillLevel</p>
+                </div>
+                <img src="@(string.IsNullOrEmpty(topFighter.ProfileImage) ? "https://placehold.co/80x80" : topFighter.ProfileImage)"
+                     class="w-20 h-20 rounded-full object-cover border-2 border-red-600 shadow-lg" alt="Top Fighter" />
+            </div>
+        </div>
+    }
+
+    <div class="max-w-7xl mx-auto text-center mb-16">
+
+        <h1 class="text-4xl font-extrabold text-gray-900 tracking-tight">
+            Tempat <span class="text-red-600">Latihan</span> Terbaik
+        </h1>
+
+        <p class="mt-2 text-lg text-gray-500">
+            Daftar Dojo dan Gym yang paling banyak diakses petarung Roman Underground.
+        </p>
+
+        <a asp-controller="Fighter" asp-action="Explore"
+           class="mt-6 inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-bold rounded-xl text-white bg-red-600 hover:bg-red-700 shadow-xl shadow-red-600/30 transition transform hover:-translate-y-1">
+            📍 Cari Lawan Terdekat
+        </a>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+
+        @foreach (var location in uniqueLocations)
+        {
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition duration-300 border border-gray-100">
+
+                <div class="relative h-40 w-full bg-gray-300 flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1579986341235-9017ad22ce94?q=80&w=400"
+                         class="w-full h-full object-cover opacity-70" />
+                </div>
+
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-900 truncate flex items-center gap-2">
+                    </h3>
+
+                    <p class="text-sm text-gray-500 mt-3">
+                        Total Petarung Terdaftar: <span class="font-bold text-gray-800">@location.FighterCount</span>
+                    </p>
+
+                    @if (location.BestFighter != null)
+                    {
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <p class="text-xs font-semibold text-gray-400 uppercase mb-2">Fighter Andalan Lokasi</p>
+                            <div class="flex items-center gap-3">
+                                <img src="@(string.IsNullOrEmpty(location.BestFighter.ProfileImage) ? "https://placehold.co/40x40" : location.BestFighter.ProfileImage)"
+                                     class="w-10 h-10 rounded-full object-cover" />
+                                <div>
+                                    <p class="text-sm font-bold text-gray-800">@location.BestFighter.Name</p>
+                                    <p class="text-xs text-red-600">@location.BestFighter.SkillLevel (@location.BestFighter.MartialArt)</p>
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+
+                    <div class="mt-6">
+                        <a asp-controller="Fighter" asp-action="Explore"
+                           class="w-full flex items-center justify-center px-4 py-2 border border-transparent rounded-lg shadow-sm text-sm font-bold text-white bg-red-600 hover:bg-red-700 transition">
+                            Cari Lawan di Sini 🥊
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+
+        @if (!uniqueLocations.Any())
+        {
+            <div class="lg:col-span-4 text-center py-16 text-gray-400">
+                <p>Belum ada lokasi yang terdaftar. Daftar sekarang untuk menjadi yang pertama!</p>
+            </div>
+        }
+
+    </div>
+</div>
